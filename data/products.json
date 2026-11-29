@@ -1,4 +1,75 @@
 [
+    {
+  "id": "GAMING-PC-STL-XEON-12C-RX470",
+  "meta": {
+    "title": "Ігровий ПК STL «Акваріум» (Xeon 12 ядер / 32GB / RX 470 / SSD+HDD / Win 11) | Купити Україна",
+    "description": "Потужний ігровий та робочий ПК у корпусі-акваріумі STL з ARGB-підсвіткою. 12-ядерний Intel Xeon E5 v3 (24 потоки), 32GB DDR3 1866MHz, AMD Radeon RX 470, SSD 120GB + HDD 500GB, БЖ AeroCool 750W.",
+    "keywords": "ігровий ПК, комп'ютер Xeon 12 ядер, Radeon RX 470, 32GB RAM, купити ігровий ПК Україна, корпус акваріум STL, AeroCool 750W"
+  },
+  "product": {
+    "name": "Ігровий ПК 12 ядер / 32GB / RX 470 / SSD + HDD / 750W / Windows 11",
+    "sku": "PC-STL-XEON12-RX470",
+    "price": 21500,
+    "currency": "UAH",
+    "images": [
+      "../img/pc-stl-rx470/1.webp",
+      "../img/pc-stl-rx470/2.webp",
+      "../img/pc-stl-rx470/3.webp",
+      "../img/pc-stl-rx470/4.webp"
+    ],
+    "specs": [
+      { "label": "Процесор", "val": "Intel Xeon E5 v3 (12 ядер / 24 потоки)" },
+      { "label": "Охолодження процесора", "val": "Баштовий кулер" },
+      { "label": "Відеокарта", "val": "AMD Radeon RX 470 (температура у FurMark ~60 °C)" },
+      { "label": "Оперативна пам'ять", "val": "32 ГБ DDR3 (1866 МГц)" },
+      { "label": "Накопичувачі", "val": "SSD 120 ГБ + HDD 500 ГБ" },
+      { "label": "Блок живлення", "val": "AeroCool 750W" },
+      { "label": "Корпус", "val": "STL «Акваріум» (скляні панелі, ARGB-вентилятори)" },
+      { "label": "Операційна система", "val": "Активована Windows 11" }
+    ],
+    "description": "Продуктивний <strong>ігровий та робочий ПК у стильному корпусі STL «Акваріум»</strong> зі скляними панелями, ефектною ARGB-підсвіткою вентиляторів та акуратним кабель-менеджментом.<br><br>Основою системи є потужний процесор <strong>Intel Xeon E5 v3 (12 ядер / 24 потоки)</strong> з ефективним <strong>баштовим кулером</strong>, що забезпечує чудову багатопоточність для ігор, стрімінгу, відеомонтажу та важких робочих завдань. Великий обсяг оперативної пам'яті <strong>32 ГБ DDR3 (1866 МГц)</strong> дає величезний запас під сучасні проєкти та багатозадачність.<br><br>За графіку відповідає надійна відеокарта <strong>AMD Radeon RX 470</strong>, яка працює тихо та холодно (у стрес-тесті FurMark температура тримається на рівні 60 °C). Зв'язка швидкого <strong>SSD 120 ГБ</strong> під систему та місткого <strong>HDD 500 ГБ</strong> під файли гарантує миттєве завантаження <strong>активованої Windows 11</strong> і достатньо місця для ігор. Живлення забезпечує блок <strong>AeroCool 750W</strong> із великим запасом потужності під майбутній апгрейд.<br><br><strong>Продуктивність в іграх:</strong> GTA V, CS2, Dota 2, World of Tanks, The Witcher 3, Skyrim Anniversary Edition, Forza Horizon та інші популярні тайтли йдуть плавно, без фризів та просідань FPS.",
+    "schema": {
+      "description": "Ігровий ПК у корпусі STL «Акваріум» з ARGB-підсвіткою: 12-ядерний Intel Xeon E5 v3 (24 потоки), 32GB DDR3 1866MHz, AMD Radeon RX 470, SSD 120GB + HDD 500GB, БЖ AeroCool 750W, Windows 11."
+    }
+  }
+},
+  {
+  "id": "GAMING-PC-SAMA-I5-4590-HD7970",
+  "meta": {
+    "title": "Ігровий ПК SAMA «Акваріум» (i5-4590 / 16GB / HD 7970 3GB / SSD / Win 11) | Купити Україна",
+    "description": "Потужний та стильний ігровий комп'ютер у корпусі-акваріумі SAMA з 6 ARGB-вентиляторами. Intel Core i5-4590, 16GB DDR3, Gigabyte Radeon HD 7970 3GB, SSD 240GB, модульний БЖ Chieftec 750W.",
+    "keywords": "ігровий ПК, комп'ютер SAMA акваріум, i5-4590, Radeon HD 7970, купити ігровий комп'ютер Україна, ПК з ARGB, Chieftec 750W"
+  },
+  "product": {
+    "name": "Ігровий ПК в корпусі-акваріумі SAMA (i5-4590 / 16GB / HD 7970 / SSD / Windows 11)",
+    "sku": "PC-SAMA-I54590-7970",
+    "price": 15500,
+    "currency": "UAH",
+    "images": [
+      "../img/pc-sama-7970/1.webp",
+      "../img/pc-sama-7970/2.webp",
+      "../img/pc-sama-7970/3.webp",
+      "../img/pc-sama-7970/4.webp",
+      "../img/pc-sama-7970/5.webp",
+      "../img/pc-sama-7970/6.webp",
+      "../img/pc-sama-7970/7.webp"
+    ],
+    "specs": [
+      { "label": "Процесор", "val": "Intel Core i5-4590 (4 ядра, до 3.7 ГГц в Turbo Boost)" },
+      { "label": "Відеокарта", "val": "Gigabyte Radeon HD 7970 (3GB GDDR5, 384-bit)" },
+      { "label": "Оперативна пам'ять", "val": "16 GB DDR3 (1600 MHz, двоканальний режим, підтримка розширення до 32 GB)" },
+      { "label": "Материнська плата", "val": "MSI B85M-P33" },
+      { "label": "Накопичувач", "val": "SSD 240 GB" },
+      { "label": "Блок живлення", "val": "Chieftec 750W (модульний)" },
+      { "label": "Корпус та охолодження", "val": "SAMA «Акваріум» (загартоване скло спереду та збоку, 6 керованих ARGB-вентиляторів)" },
+      { "label": "Операційна система", "val": "Windows 11" }
+    ],
+    "description": "Стильний та продуктивний <strong>ігровий ПК у ефектному корпусі-акваріумі SAMA</strong> із загартованим склом спереду та збоку, оснащений <strong>6 керованими ARGB-вентиляторами</strong> для яскравого вигляду та чудового продуву.<br><br>За швидкість роботи відповідає 4-ядерний процесор <strong>Intel Core i5-4590 (до 3.7 ГГц)</strong> у парі з відеокартою <strong>Gigabyte Radeon HD 7970 (3GB GDDR5, 384-bit)</strong>, яка за продуктивністю знаходиться на рівні GTX 1050 Ti / RX 570. Встановлено <strong>16 GB оперативної пам'яті DDR3 (1600 MHz)</strong> у швидкому двоканальному режимі з можливістю розширення до 32 GB.<br><br>Швидке завантаження <strong>Windows 11</strong> та програм за лічені секунди забезпечує накопичувач <strong>SSD 240 GB</strong> на надійній материнській платі <strong>MSI B85M-P33</strong>. Живлення системи гарантує якісний модульний блок живлення <strong>Chieftec 750W</strong> — жодних зайвих дротів у корпусі та великий запас потужності під майбутній апгрейд.",
+    "schema": {
+      "description": "Ігровий ПК у корпусі-акваріумі SAMA з 6 ARGB-вентиляторами: Intel Core i5-4590, Gigabyte Radeon HD 7970 3GB, 16GB DDR3, SSD 240GB, модульний БЖ Chieftec 750W, Windows 11."
+    }
+  }
+},
   {
   "id": "RP2350-PIZERO-ESPECTRUM",
   "meta": {
