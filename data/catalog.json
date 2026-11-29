@@ -3,13 +3,13 @@
   "id": "GAMING-PC-STL-XEON-12C-RX470",
   "name": "Ігровий ПК 12 ядер / 32GB / RX 470 / SSD + HDD / 750W / Windows 11",
   "price": 0,
-  "img": "../img/pc-stl-rx470/1.jpg"
+  "img": "../img/pc-stl-rx470/1.webp"
 },
   {
   "id": "GAMING-PC-SAMA-I5-4590-HD7970",
   "name": "Ігровий ПК в корпусі-акваріумі SAMA (i5-4590 / 16GB / HD 7970 / SSD / Windows 11)",
   "price": 15500,
-  "img": "../img/pc-sama-7970/1.jpg"
+  "img": "../img/pc-sama-7970/1.webp"
 },
 {
   "id": "ZXM-PHOENIX-08-1-DIY",
