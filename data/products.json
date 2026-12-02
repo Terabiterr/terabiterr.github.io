@@ -375,15 +375,14 @@
     "product": {
       "name": "Ленінград 48КБ (New Build)",
       "sku": "LENINGRAD-48-NEW",
-      "price": 3800,
+      "price": 2800,
       "currency": "UAH",
       "images": [
         "../img/leningrad_48_assembled/1.jpg",
         "../img/leningrad_48_assembled/2.jpg",
         "../img/leningrad_48_assembled/3.jpg",
         "../img/leningrad_48_assembled/4.jpg",
-        "../img/leningrad_48_assembled/5.jpg",
-        "../img/leningrad_48_assembled/6.jpg"
+        "../img/leningrad_48_assembled/5.jpg"
       ],
       "specs": [
         {
