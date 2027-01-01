@@ -1,22 +1,17 @@
 [
-  {
-  "id": "GAMING-PC-STL-XEON-12C-RX470",
-  "name": "Ігровий ПК 12 ядер / 32GB / RX 470 / SSD + HDD / 750W / Windows 11",
-  "price": 21500,
-  "img": "../img/pc-stl-rx470/1.webp"
-},
-  {
-  "id": "GAMING-PC-SAMA-I5-4590-HD7970",
-  "name": "Ігровий ПК в корпусі-акваріумі SAMA (i5-4590 / 16GB / HD 7970 / SSD / Windows 11)",
-  "price": 15500,
-  "img": "../img/pc-sama-7970/1.webp"
-},
 {
   "id": "ZXM-PHOENIX-08-1-DIY",
   "name": "ZXM-Phoenix 08.1 Конструктор для самостійної збірки",
   "price": 6900,
   "img": "../img/pheonix/1.jpg"
 },
+{
+  "id": "ZX-LENINGRAD-3-2-ASSEMBLED",
+  "name": "ZX Spectrum Ленінград 3.2 (Зібрана та перевірена плата) — Найкращий клон Ленінграда",
+  "price": 3800,
+  "img": "../img/leningrad-3-2/1.jpg"
+},
+
   {
   "id": "LENINGRAD-3-2-RETRO",
   "name": "Ленинград 3.2 стара школа для професіоналів (DIY конструктор)",
@@ -28,12 +23,6 @@
   "name": "Радіоконструктор навчальний набір \"Радіоприймач CF210SP AM/FM DIY KIT\"",
   "price": 390,
   "img": "../img/cf210sp/1.webp"
-},
-{
-  "id": "RP2350-PIZERO-ESPECTRUM",
-  "name": "RP2350 PiZero Waveshare + PSRAM64 + MicroSD (ESpectrum + TR-DOS)",
-  "price": 2350,
-  "img": "../img/rp2350/1.jpg"
 },
   {
   "id": "DIY-MURMULATOR-RP2040",
@@ -66,12 +55,6 @@
     "img": "/img/pentadiv/1.jpg"
   },
   {
-    "id": "DENDY-018",
-    "name": "Dendy (Famicom Clone) Великий пакет",
-    "price": 1350,
-    "img": "/img/dendy_8bit/1.jpg"
-  },
-  {
   "id": "MURMULATOR-USB-HUB-X4",
   "name": "Конструктор Murmulator (з USB Hub x4)",
   "price": 1350,
@@ -82,12 +65,6 @@
     "name": "ZX Spectrum конструктор Львів 48КБ",
     "price": 3800,
     "img": "/img/lviv/1.webp"
-  },
-  {
-    "id": "ZX-008",
-    "name": "USB клавіатура конструктор (RP2040)",
-    "price": 420,
-    "img": "/img/keyboard/1.webp"
   },
   {
     "id": "ZX-009",
@@ -114,7 +91,7 @@
     "img": "/img/leningrad/1.webp"
   },
   {
-    "id": "ZX-SPECTRUM-MURMULATOR-RP2040",
+    "id": "ZX-SPECTRUM-MURMULATOR + SD Card (Ігр та демки в комплекті)",
     "name": "ZX Spectrum Murmulator (RP2040, FruitBat)",
     "price": 1370,
     "img": "../img/zx_spectrum_murmulator/1.jpg"
@@ -148,12 +125,6 @@
     "name": "Конструктор звукової карти General Sound 2MB",
     "price": 4200,
     "img": "img/GS/1.jpg"
-  },
-  {
-    "id": "LENINGRAD-48-NEW",
-    "name": "Ленінград 48КБ (1533 серія)",
-    "price": 2800,
-    "img": "img/leningrad_48_assembled/1.jpg"
   },
   {
     "id": "ZX-SOUND-MULTISOUND",
@@ -202,12 +173,6 @@
     "name": "Аврора + Йолка (Чисті плати)",
     "price": 1100,
     "img": "/img/leningrad_graph/1.jpg"
-  },
-  {
-    "id": "ZX-018",
-    "name": "Леніград 48 чиста оригінальна плата",
-    "price": 750,
-    "img": "/img/leningrad_clear/1.jpg"
   },
   {
     "id": "TETRIS-018",

@@ -43,11 +43,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zxkit.com.ua/products/template.html?id=ZX-008</loc>
-    <lastmod>2026-06-23</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://zxkit.com.ua/products/template.html?id=ZX-009</loc>
     <lastmod>2026-06-23</lastmod>
     <priority>0.8</priority>
@@ -59,16 +54,6 @@
   </url>
   <url>
     <loc>https://zxkit.com.ua/products/template.html?id=ZX-017</loc>
-    <lastmod>2026-06-23</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://zxkit.com.ua/products/template.html?id=ZX-018</loc>
-    <lastmod>2026-06-23</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://zxkit.com.ua/products/template.html?id=DENDY-018</loc>
     <lastmod>2026-06-23</lastmod>
     <priority>0.8</priority>
   </url>
@@ -785,12 +770,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zxkit.com.ua/products/template.html?id=LENINGRAD-48-NEW</loc>
-    <lastmod>2026-07-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://zxkit.com.ua/products/template.html?id=quartz-14318&amp;isComponent=true</loc>
     <lastmod>2026-07-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -1137,11 +1116,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zxkit.com.ua/products/template.html?id=RP2350-PIZERO-ESPECTRUM</loc>
-    <lastmod>2026-11-05</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://zxkit.com.ua/products/template.html?id=CF210SP-AM-FM-DIY-KIT</loc>
     <lastmod>2026-11-21</lastmod>
     <priority>0.8</priority>
@@ -1152,13 +1126,8 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zxkit.com.ua/products/template.html?id=GAMING-PC-SAMA-I5-4590-HD7970</loc>
-    <lastmod>2026-11-29</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://zxkit.com.ua/products/template.html?id=GAMING-PC-STL-XEON-12C-RX470</loc>
-    <lastmod>2026-11-29</lastmod>
+    <loc>https://zxkit.com.ua/products/template.html?id=ZX-LENINGRAD-3-2-ASSEMBLED</loc>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>
